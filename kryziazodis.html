@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kryžiažodis | Pinigų plovimas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1><i class="ti ti-pencil" aria-hidden="true"></i> Kryžiažodis</h1>
+        <p>Paspausk ant užuominos arba langelio ir įrašyk. Antras paspaudimas ant langelio keičia kryptį, rodyklėmis galima judėti po tinklelį.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="cw-layout">
+        <div>
+          <div class="cw-grid-wrap">
+            <div class="cw-grid" id="cw-grid"></div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+            <button class="btn btn-dark" id="btn-check">✔ Tikrinti</button>
+            <button class="btn btn-outline" id="btn-reveal"><i class="ti ti-eye" aria-hidden="true"></i> Parodyti atsakymus</button>
+            <button class="btn btn-outline" id="btn-clear"><i class="ti ti-eraser" aria-hidden="true"></i> Išvalyti</button>
+          </div>
+          <div id="cw-message" style="margin-top:6px"></div>
+        </div>
+
+        <div class="card">
+          <h3><i class="ti ti-arrow-right" aria-hidden="true"></i> Horizontaliai</h3>
+          <ol class="clue-list" id="clues-h"></ol>
+          <h3><i class="ti ti-arrow-down" aria-hidden="true"></i> Vertikaliai</h3>
+          <ol class="clue-list" id="clues-v"></ol>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/kryziazodis.js"></script>
+</body>
+</html>

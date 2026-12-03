@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasaulio žemėlapis | Pinigų plovimas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Leaflet – nemokama žemėlapių biblioteka -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1><i class="ti ti-world" aria-hidden="true"></i> Pinigų plovimas pasaulio žemėlapyje</h1>
+        <p>FATF „juodasis“ ir „pilkasis“ sąrašai (2026 m. spalio 30 d.), garsiausi skandalai, dažnai minimi finansinio slaptumo centrai ir kovos institucijos. Paspausk ant taško.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="map-filters" id="filters"></div>
+      <div class="map-layout">
+        <div id="map"></div>
+        <div class="card info-panel" id="info">
+          <p class="placeholder"><i class="ti ti-click" aria-hidden="true"></i> Paspausk ant taško žemėlapyje, kad pamatytum informaciją apie šalį.</p>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:24px">
+        <strong>Kaip skaityti:</strong> buvimas „pilkajame“ sąraše nereiškia, kad šalis yra nusikalstama – ji įsipareigojo ištaisyti trūkumus ir yra stebima.
+        Finansinio slaptumo centrai nėra nelegalūs, bet dėl slaptumo ir paprasto įmonių steigimo dažnai minimi pinigų plovimo tyrimuose.
+      </div>
+
+      <h2>Visas sąrašas</h2>
+      <div id="list"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/zemelapis.js"></script>
+</body>
+</html>
